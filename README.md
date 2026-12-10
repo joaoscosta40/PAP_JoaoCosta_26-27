@@ -4,7 +4,7 @@ PAP 2026/2027 — João Costa · TGPSI · 3.º ano
 
 ## Projeto
 
-Marcador eletrónico de basquetebol arcade para dois jogadores, baseado em Arduino Mega 2560.
+Marcador eletrónico de basquetebol arcade para dois jogadores, baseado em Arduino Mega 2560. Âmbito: eletrónica, programação e aplicação Android.
 
 ## Funcionalidades previstas
 
@@ -13,22 +13,18 @@ Marcador eletrónico de basquetebol arcade para dois jogadores, baseado em Ardui
 - Oito dígitos: três por jogador e dois para o tempo.
 - Botões START/RESET, seletores de modo e som e buzzer.
 - Bluetooth HC-05 e aplicação Android com nomes e histórico.
-- Estrutura arcade com dois aros, retorno de bolas e rodas.
 
 ## Organização
 
-| Pasta | Conteúdo |
-|---|---|
-| [Arduino](Arduino/) | Firmware |
-| [App](App/) | Aplicação Android |
-| [Fusion360](Fusion360/) | Modelos e scripts CAD |
-| [Documentacao](Documentacao/) | Relatório e documentação técnica |
-| [Planeamento](Planeamento/) | Trello e Gantt |
-| [Evidencias](Evidencias/) | Fotografias, vídeos e testes |
+- [Arduino](Arduino/): firmware.
+- [App](App/): aplicação Android.
+- [Documentacao](Documentacao/): relatório técnico.
+- [Planeamento](Planeamento/): Trello e Gantt.
+- [Evidencias](Evidencias/): fotografias e testes.
 
 ## Estado
 
-Em desenvolvimento. As funcionalidades e os testes serão documentados após validação.
+Em desenvolvimento. Resultados de testes sujeitos a validação.
 
 ## Marcos
 
