@@ -1,0 +1,25 @@
+index,Cartão,Lista,Início,Conclusão prevista,Duração (dias corridos)
+0,Definir tema e objetivos,Concluídas,2026-11-18,2026-11-18,1
+1,Selecionar componentes,Concluídas,2026-11-18,2026-11-19,2
+2,"Programar estados, modos e temporizador",Concluídas,2026-11-18,2026-11-27,10
+3,"Programar sensores, botões e buzzer",Concluídas,2026-11-19,2026-11-27,9
+4,"Validar montagem Arduino, sensores e comandos",Em curso,2026-11-27,2026-12-11,15
+5,Organizar Trello e mapa de Gantt,Em curso,2026-12-07,2026-12-12,6
+6,Entregar Trello e Gantt,A realizar,2026-12-14,2026-12-14,1
+7,Ligar e testar HC-05,A realizar,2026-12-08,2026-12-13,6
+8,Testar primeiro display e circuito de potência,A realizar,2026-12-14,2026-12-20,7
+9,Preparar primeira versão do relatório,Em curso,2026-12-08,2026-12-21,14
+10,Entregar primeira versão,A realizar,2026-12-22,2026-12-22,1
+11,Desenvolver aplicação Android e Bluetooth,A realizar,2026-12-23,2027-01-10,19
+12,Implementar nomes e histórico de partidas,A realizar,2027-01-04,2027-01-10,7
+13,Rever correções e avaliação intermédia,A realizar,2027-01-10,2027-01-15,6
+14,Integrar displays de tempo e pontuações,A realizar,2027-01-11,2027-01-20,10
+15,Integrar Arduino e aplicação Android,A realizar,2027-01-16,2027-01-24,9
+16,Montar estrutura arcade e cablagem,A realizar,2027-01-25,2027-02-07,14
+17,Testar sistema completo e corrigir erros,A realizar,2027-02-08,2027-02-12,5
+18,"Finalizar relatório, fotografias e vídeo",A realizar,2027-02-08,2027-02-12,5
+19,Revisão final e margem de segurança,A realizar,2027-02-13,2027-02-18,6
+20,Entrega final da PAP,A realizar,2027-02-19,2027-02-19,1
+21,Preparar apresentação e ensaiar defesa,A realizar,2027-02-20,2027-03-04,13
+22,Pré-apresentação (data provisória),A realizar,2027-03-05,2027-03-05,1
+23,Apresentação e defesa (janela oficial),A realizar,2027-03-15,2027-03-19,5
