@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project name="PontuaJá — PAP 2026/2027" company="AEAAV" webLink="" view-date="2026-11-18" view-index="0" gantt-divider-location="500" resource-divider-location="300" version="3.3" locale="pt_PT">
+  <description>João Costa, 3.F, n.º 11. Datas internas estimadas; confirmar estados e data da defesa. Calendário em dias corridos.</description>
+  <calendars>
+    <day-types />
+    <default-week sun="0" mon="0" tue="0" wed="0" thu="0" fri="0" sat="0" />
+    <only-show-weekends value="false" />
+    <overriden-day-types />
+    <days />
+  </calendars>
+  <tasks empty-milestones="true">
+    <taskproperties />
+    <task id="0" name="Definir tema e objetivos" color="#2e8b57" meeting="false" start="2026-11-18" duration="1" complete="100" expand="true" />
+    <task id="1" name="Selecionar componentes" color="#2e8b57" meeting="false" start="2026-11-18" duration="2" complete="100" expand="true" />
+    <task id="2" name="Programar estados, modos e temporizador" color="#2e8b57" meeting="false" start="2026-11-18" duration="10" complete="100" expand="true" />
+    <task id="3" name="Programar sensores, botões e buzzer" color="#2e8b57" meeting="false" start="2026-11-19" duration="9" complete="100" expand="true" />
+    <task id="4" name="Validar montagem Arduino, sensores e comandos" color="#e6a23c" meeting="false" start="2026-11-27" duration="15" complete="0" expand="true" />
+    <task id="5" name="Organizar Trello e mapa de Gantt" color="#e6a23c" meeting="false" start="2026-12-07" duration="6" complete="0" expand="true" />
+    <task id="6" name="Entregar Trello e Gantt" color="#477db3" meeting="true" start="2026-12-14" duration="0" complete="0" expand="true" />
+    <task id="7" name="Ligar e testar HC-05" color="#477db3" meeting="false" start="2026-12-08" duration="6" complete="0" expand="true" />
+    <task id="8" name="Testar primeiro display e circuito de potência" color="#477db3" meeting="false" start="2026-12-14" duration="7" complete="0" expand="true" />
+    <task id="9" name="Preparar primeira versão do relatório" color="#e6a23c" meeting="false" start="2026-12-08" duration="14" complete="0" expand="true" />
+    <task id="10" name="Entregar primeira versão" color="#477db3" meeting="true" start="2026-12-22" duration="0" complete="0" expand="true" />
+    <task id="11" name="Desenvolver aplicação Android e Bluetooth" color="#477db3" meeting="false" start="2026-12-23" duration="19" complete="0" expand="true" />
+    <task id="12" name="Implementar nomes e histórico de partidas" color="#477db3" meeting="false" start="2027-01-04" duration="7" complete="0" expand="true" />
+    <task id="13" name="Rever correções e avaliação intermédia" color="#477db3" meeting="false" start="2027-01-10" duration="6" complete="0" expand="true" />
+    <task id="14" name="Integrar displays de tempo e pontuações" color="#477db3" meeting="false" start="2027-01-11" duration="10" complete="0" expand="true" />
+    <task id="15" name="Integrar Arduino e aplicação Android" color="#477db3" meeting="false" start="2027-01-16" duration="9" complete="0" expand="true" />
+    <task id="16" name="Montar estrutura arcade e cablagem" color="#477db3" meeting="false" start="2027-01-25" duration="14" complete="0" expand="true" />
+    <task id="17" name="Testar sistema completo e corrigir erros" color="#477db3" meeting="false" start="2027-02-08" duration="5" complete="0" expand="true" />
+    <task id="18" name="Finalizar relatório, fotografias e vídeo" color="#477db3" meeting="false" start="2027-02-08" duration="5" complete="0" expand="true" />
+    <task id="19" name="Revisão final e margem de segurança" color="#477db3" meeting="false" start="2027-02-13" duration="6" complete="0" expand="true" />
+    <task id="20" name="Entrega final da PAP" color="#477db3" meeting="true" start="2027-02-19" duration="0" complete="0" expand="true" />
+    <task id="21" name="Preparar apresentação e ensaiar defesa" color="#477db3" meeting="false" start="2027-02-20" duration="13" complete="0" expand="true" />
+    <task id="22" name="Pré-apresentação (data provisória)" color="#477db3" meeting="true" start="2027-03-05" duration="0" complete="0" expand="true" />
+    <task id="23" name="Apresentação e defesa (janela oficial)" color="#477db3" meeting="false" start="2027-03-15" duration="5" complete="0" expand="true" />
+  </tasks>
+  <resources />
+  <allocations />
+  <vacations />
+  <taskdisplaycolumns />
+  <previous />
+  <roles />
+</project>
