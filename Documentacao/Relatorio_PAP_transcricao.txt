@@ -1,0 +1,323 @@
+Transcrição textual do relatório anterior (não substitui o ODT original; sem imagens; estado histórico).
+
+<PARSED TEXT FOR PAGE: 1 / 15>
+        RELATÓRIO DA
+PROVA DE APTIDÃO PROFISSIONAL
+
+
+
+
+                       PontuaJá
+
+
+
+
+         Aluno: João Costa (N.º 11)          Curso
+     profissional:   Técnico      de   Gestão      e
+     Programação de Sistemas Informáticos
+            Professor(a)                        orientador(a):
+ ______________________________
+
+
+
+
+       Albergaria-a-Velha | Ano letivo 2026/2027
+<PARSED TEXT FOR PAGE: 2 / 15>
+AGRADECIMENTOS (facultativo)
+ [Preencher no final, caso se justifique.]
+<PARSED TEXT FOR PAGE: 3 / 15>
+RESUMO
+ A minha Prova de Aptidão Profissional (PAP) consiste no desenvolvimento de um sistema
+ eletrónico para uma máquina de basquetebol estilo arcade, com duas cestas e pontuação
+ independente para dois jogadores. O sistema será controlado por um Arduino Mega 2560, que
+ receberá os sinais de dois sensores infravermelhos e atualizará os displays de sete segmentos.
+ Estão previstos dois modos: competição, com duração de 60 segundos, e livre, sem limite de
+ tempo. Dois seletores permitirão escolher o modo e ativar ou desativar os avisos sonoros. Uma
+ aplicação Android deverá receber, por Bluetooth, os resultados das partidas de competição,
+ guardar o histórico e permitir identificar os jogadores pelo nome. Até ao momento foram
+ definidos os requisitos, escolhidos e recebidos os materiais e desenvolvida uma versão inicial do
+ programa Arduino. Esta versão inclui estados de jogo, seleção de modos, temporizador e
+ comandos para simular a pontuação no Monitor Série. A montagem física, a ligação dos
+ sensores e displays e a aplicação Android ainda não foram concluídas. Este relatório apresenta
+ o planeamento, as decisões tomadas e o progresso efetivamente realizado.
+ Palavras-chave: Arduino Mega; basquetebol arcade; sensores IR; displays de sete segmentos;
+ Bluetooth.
+
+
+
+ABSTRACT
+ This Professional Aptitude Project aims to develop an electronic control and scoring system for a
+ two-player arcade basketball machine. An Arduino Mega 2560 will manage two infrared sensors,
+ score displays and game timing. The planned operating modes are a 60-second competition mode
+ and an unlimited free-play mode. An Android application is planned to receive competition results
+ through Bluetooth, save game history and associate player names with scores. At this stage, the
+ components have been selected and received, and an initial Arduino program has been developed.
+ The physical assembly, electronic integration and Android application remain to be completed.
+<PARSED TEXT FOR PAGE: 4 / 15>
+ÍNDICE
+1. ENQUADRAMENTO LEGAL PAP.....................................................................................................5
+2.      INTRODUÇÃO...................................................................................................................................6
+3.      OBJETIVOS DO PROJETO...............................................................................................................7
+4.      FUNDAMENTAÇÃO DO PROJETO..................................................................................................8
+5.      DESENVOLVIMENTO E CONCRETIZAÇÃO DO PROJETO...........................................................9
+     5.1. Conceção e preparação............................................................................................................... 10
+     5.2. Execução / implementação..........................................................................................................10
+     5.3. Alterações e decisões tomadas....................................................................................................10
+     5.4. Produto, serviço, intervenção ou atuação final.............................................................................10
+     5.5. Evidências da concretização........................................................................................................10
+6.      CONCLUSÃO...................................................................................................................................10
+7.      REFERÊNCIAS BIBLIOGRÁFICAS.................................................................................................11
+8.      ANEXOS E APÊNDICES (quando aplicável)...................................................................................12
+
+
+
+
+ÍNDICE DE FIGURAS / TABELAS (quando aplicável)
+Figura 1 — Arduino Mega 2560, protoboard, cabos jumper, carregador USB e componentes embala-
+dos.
+Figura 2 — Botão de painel e seletores rotativos.
+Figura 3 — Displays, fonte de alimentação e componentes eletrónicos de controlo.
+
+
+LISTA DE SIGLAS E ABREVIATURAS (quando aplicável)
+  PAP — Prova de Aptidão Profissional; IR — infravermelhos; USB — Universal Serial Bus; LED —
+  díodo emissor de luz; IDE — ambiente de desenvolvimento integrado.
+<PARSED TEXT FOR PAGE: 5 / 15>
+1. ENQUADRAMENTO LEGAL PAP
+A Prova de Aptidão Profissional (PAP) rege-se pelos seguintes diplomas:
+   a) D.L. n.º 55/2018, de 6 de julho: Currículo dos ensinos básico e secundário e os princípios
+      orientadores da avaliação das aprendizagens.
+   b) Portaria n.º 235-A/2018, de 23 de agosto: Regulamentação dos cursos profissionais a que se
+      referem as alíneas a) do n.º 1 do Art.º 9.º do D.L. n.º 396/2007, de 31 de dezembro, na sua
+      redação atual, e b) do n.º 4 do Art.º 7.º do D.L. n.º 55/2018, de 6 de julho.
+   c) Regulamento da PAP do Agrupamento de Escolas de Albergaria-a-Velha (AEAAV), aprovado
+      pelo Conselho Geral do AEAAV e que faz parte integrante do seu Regulamento Interno.
+De acordo com o n.º 2 do Art.º 29º da Portaria n.º 235-A/2018, de 23 de agosto, a PAP consiste na
+apresentação e defesa, perante um júri, de um projeto consubstanciado num produto, material ou
+intelectual, numa intervenção ou numa atuação, consoante a natureza dos cursos, bem como do
+respetivo relatório final de realização e apreciação crítica, demonstrativo de conhecimentos, aptidões,
+atitudes e competências profissionais adquiridos ao longo do percurso formativo do aluno, em todas as
+componentes de formação, com especial enfoque nas áreas de competências inscritas no Perfil dos
+Alunos à Saída da Escolaridade Obrigatória e no perfil profissional associado à respetiva qualificação.
+Tendo em conta a sua natureza, o projeto poderá ser desenvolvido em equipa, desde que, em todas
+as suas fases e momentos de concretização, seja visível e avaliável a contribuição individual
+específica de cada um dos membros da equipa.
+O projeto da PAP deverá evidenciar as competências e os saberes que desenvolveu ao longo dos 3
+anos de formação.
+Principais objetivos da PAP
+   a) Concretizar conhecimentos, competências e atitudes inerentes às funções da área profissional
+      em que o curso se insere, adquiridas ao longo da formação.
+   b) Proporcionar o maior ajustamento/proximidade entre o(a) aluno(a), a escola e as entidades
+      enquadradoras.
+   c) Desenvolver o espírito crítico, na conceção, no desenvolvimento e na execução de um projeto
+      de natureza transdisciplinar.
+   d) Permitir o aperfeiçoamento de competências, para além das adquiridas em contexto de escola,
+      no confronto com os métodos e técnicas usados em contexto real de trabalho.
+
+
+
+
+                                                                                                5 de 15
+<PARSED TEXT FOR PAGE: 6 / 15>
+2. INTRODUÇÃO
+
+
+Apresentação e enquadramento do projeto
+  O projeto consiste na construção de um sistema eletrónico para uma máquina de basquetebol
+  arcade com duas cestas. É desenvolvido no âmbito do curso profissional de Técnico de Gestão e
+  Programação de Sistemas Informáticos (TGPSI), combinando programação, eletrónica e
+  comunicação entre dispositivos.
+  A estrutura em aço da máquina será construída em colaboração com dois colegas do curso
+  profissional de Técnico de Manutenção Industrial/Mecatrónica.
+Justificação da escolha
+  Escolhi este projeto por querer aplicar a programação num equipamento físico e interativo. A
+  máquina permite desenvolver competências de programação e integração de componentes, além de
+  proporcionar uma atividade de competição entre dois jogadores.
+Problema, necessidade ou oportunidade
+  Numa máquina de basquetebol arcade é necessário registar os cestos de forma automática,
+  apresentar a pontuação de cada jogador e controlar a duração das partidas. O desafio é integrar
+  estas funções num sistema simples e autónomo, com possibilidade de guardar resultados numa
+  aplicação.
+Objetivos
+ Desenvolver um sistema de controlo e pontuação para duas cestas de basquetebol arcade, com
+ Arduino Mega 2560, deteção de cestos, displays, dois modos de funcionamento e registo de
+ resultados de competição numa aplicação Android.
+Organização do relatório
+  O relatório apresenta o enquadramento do projeto, os objetivos, a fundamentação, a preparação e o
+  desenvolvimento realizado. Inclui ainda as decisões técnicas, as evidências disponíveis e os
+  aspetos que faltam concluir.
+
+
+
+
+                                                                                            6 de 15
+<PARSED TEXT FOR PAGE: 7 / 15>
+3. OBJETIVOS DO PROJETO
+• Definir os requisitos de funcionamento da máquina.
+• Selecionar e organizar os componentes eletrónicos.
+• Programar o Arduino para gerir os estados e os modos de jogo.
+• Implementar a contagem de 60 segundos no modo competição.
+• Permitir pontuação independente para os dois jogadores.
+• Integrar dois sensores IR para detetar os cestos.
+• Controlar oito displays de sete segmentos: dois para o tempo e três para cada pontuação.
+• Utilizar dois seletores para o som e o modo de jogo.
+• Comunicar os resultados por Bluetooth com uma aplicação Android.
+• Guardar o histórico das partidas de competição e os nomes dos jogadores.
+• Testar, documentar e apresentar o sistema final.
+
+
+
+
+                                                                                             7 de 15
+<PARSED TEXT FOR PAGE: 8 / 15>
+4. FUNDAMENTAÇÃO DO PROJETO
+O projeto PontuaJá combina programação, eletrónica e comunicação entre dispositivos. O Arduino
+Mega 2560 será responsável pela gestão dos estados do jogo, leitura dos sensores infravermelhos,
+temporização, pontuação e controlo dos avisos sonoros. A programação é realizada em C/C++ no Ar-
+duino IDE, com recurso ao GitHub para organizar o código.
+Os oito displays de sete segmentos apresentarão o tempo e as pontuações. O módulo HC-05 permitirá
+enviar os resultados das partidas de competição para uma aplicação Android, destinada ao registo do
+histórico e dos nomes dos jogadores. A alimentação e os circuitos de controlo dos displays serão vali-
+dados antes da montagem.
+O público-alvo é a comunidade escolar, principalmente os alunos, promovendo o entretenimento e a
+competição saudável.
+
+
+
+
+5. DESENVOLVIMENTO E CONCRETIZAÇÃO DO PROJETO
+
+   5.1. Conceção e preparação
+  O sistema foi pensado para duas cestas, com um sensor por cesta e um ponto por bola detetada.
+  No modo competição, os jogadores dispõem de 60 segundos e o resultado final deverá ser enviado
+  para a aplicação. No modo livre, os pontos são contabilizados sem limite de tempo. A escolha dos
+  modos será feita por um seletor físico; outro seletor controlará os avisos sonoros. A programação
+  está a ser desenvolvida por etapas, antes da integração com os componentes.
+
+
+   5.2. Execução / implementação
+Até ao momento, defini os requisitos, selecionei os materiais e desenvolvi o programa de controlo do
+Arduino. O código inclui os estados do jogo, os modos livre e competição, o temporizador de 60 segun-
+dos, a pontuação independente e os comandos de simulação pelo Monitor Série.
+Foram ainda programadas a leitura dos sensores IR com um intervalo de segurança de 300 ms, a
+leitura dos botões com proteção contra contactos repetidos, os seletores e uma sequência de três api-
+tos no final da competição. Foram efetuadas verificações de compilação no Arduino IDE. Falta comple-
+tar o cancelamento do aviso sonoro pelo RESET e pelo seletor de som.
+Os materiais foram recebidos, mas ainda não foram realizados testes físicos na placa. O acesso aos
+componentes está previsto para a próxima aula de PAP, em princípio a 2 de dezembro. As fotografias
+seguintes documentam os materiais recebidos.
+
+
+
+                                                                                               8 de 15
+<PARSED TEXT FOR PAGE: 9 / 15>
+ Figura 1 — Arduino Mega 2560, protoboard, cabos jumper, carregador USB e componentes embala-
+                                              dos.
+O Arduino controla o sistema; a protoboard e os cabos permitem realizar ligações de teste. O car-
+regador USB fornece alimentação de 5 V. Os dois sensores IR destinam-se à deteção dos cestos.
+
+
+
+
+                          Figura 2 — Botão de painel e seletores rotativos.
+O botão de painel destina-se a iniciar a partida. Os dois seletores permitem escolher o modo de jogo e
+ativar ou desativar o som. O botão RESET, previsto na lista de materiais, reinicia o sistema.
+
+
+
+                                                                                               9 de 15
+<PARSED TEXT FOR PAGE: 10 / 15>
+          Figura 3 — Displays, fonte de alimentação e componentes eletrónicos de controlo.
+Os oito displays apresentam o tempo e as pontuações. A fonte de 12 V destina-se ao circuito dos dis-
+plays. Os ULN2003A e transístores BC327-40 são componentes disponíveis para avaliação do circuito
+de controlo. O módulo HC-05 permite a comunicação Bluetooth; o buzzer ativo de 5 V emite os avisos
+sonoros. O módulo matricial MAX7219 será avaliado, sem utilização definitiva confirmada.
+
+
+   5.3. Alterações e decisões tomadas
+Optei por sensores infravermelhos em vez de microinterruptores mecânicos. Defini dois modos de
+jogo, sem função de pausa, e distribuí os oito displays por dois dígitos de tempo e três dígitos para
+cada jogador.
+Foi definido um intervalo de segurança de 300 ms para evitar contagens repetidas e um aviso de três
+apitos no final da competição. A aplicação Android será utilizada para guardar os resultados das par-
+tidas de competição, sem controlar diretamente a máquina.
+
+
+   5.4. Produto, serviço, intervenção ou atuação final
+  Foram definidos os dois modos de funcionamento e a disposição dos oito displays individuais: dois
+  para o tempo, três para o jogador 1 e três para o jogador 2. A lista de materiais foi entregue à escola
+  e os componentes já foram recebidos. O projeto prevê colaboração com a área de mecânica na
+  estrutura física da máquina. Antes da montagem definitiva será necessário validar o circuito de
+  alimentação e controlo dos displays.
+
+
+   5.5. Evidências da concretização
+
+                                                                                                 10 de 15
+<PARSED TEXT FOR PAGE: 11 / 15>
+As evidências disponíveis são as fotografias dos materiais recebidos (figuras 1 a 3), o código C/C++
+desenvolvido e as verificações de compilação no Arduino IDE. O código inclui os estados PARADO,
+A_DECORRER e TERMINADO, os comandos START, STOP, RESET, STATUS, P1 e P2, os modos
+LIVRE e COMPETICAO e a temporização com millis().
+O aviso sonoro de três apitos já foi programado. Os testes físicos, a integração dos displays, a comuni-
+cação Bluetooth e a aplicação Android ainda estão por realizar. As capturas do Arduino IDE e os regis -
+tos de testes poderão ser acrescentados quando estiverem disponíveis.
+Repositório: https://github.com/joaoscosta40/PAP_JoaoCosta_26-27
+
+
+
+
+                                                                                               11 de 15
+<PARSED TEXT FOR PAGE: 12 / 15>
+6. CONCLUSÃO
+Dificuldades e estratégias de superação
+A principal dificuldade nesta fase é a indisponibilidade temporária dos materiais para testes. Para con-
+tinuar a avançar, tenho desenvolvido o código por etapas e realizado verificações de compilação. As
+dificuldades da montagem serão analisadas após os testes físicos.
+
+
+Competências desenvolvidas
+ Nesta fase, desenvolvi competências de organização, definição de requisitos e programação
+ para Arduino, incluindo estados do jogo, condições e temporização com millis(). A integração dos
+ componentes físicos ainda será realizada.
+Balanço crítico do projeto
+  O principal ponto forte é a combinação de programação com um equipamento físico e interativo. A
+  principal limitação atual é ainda não existir uma montagem funcional. Os próximos passos passam
+  pela validação do circuito dos displays e pelos testes com os sensores.
+Análise SWOT
+  Forças:      projeto     prático      e     interativo;    componentes        já disponíveis.
+  Fraquezas: integração física ainda não iniciada; dependência de testes dos displays.
+  Oportunidades: aplicar conhecimentos de programação, eletrónica e desenvolvimento Android.
+  Ameaças: dificuldades técnicas na alimentação, cablagem e deteção dos cestos.
+Conclusão e trabalho futuro
+ Até ao momento foram definidos os requisitos, os modos de jogo e a lista de componentes, e foi
+ desenvolvida uma primeira versão do programa. Falta realizar a montagem, testar os sensores e
+ os displays, integrar o buzzer e o Bluetooth e criar a aplicação Android. A avaliação final do
+ funcionamento será feita após estas etapas.
+
+
+
+
+                                                                                               12 de 15
+<PARSED TEXT FOR PAGE: 13 / 15>
+7. REFERÊNCIAS BIBLIOGRÁFICAS
+ Repositório        do      projeto:       https://github.com/joaoscosta40/PAP_JoaoCosta_26-27
+ [Acrescentar as fichas técnicas e outras fontes realmente utilizadas.]
+
+
+
+
+                                                                                         13 de 15
+<PARSED TEXT FOR PAGE: 14 / 15>
+8. ANEXOS E APÊNDICES (quando aplicável)
+Anexos
+  [Adicionar fichas técnicas dos componentes, se utilizadas.]
+Apêndices
+  [Adicionar código-fonte, esquemas elétricos e registos de testes quando estiverem disponíveis.]
+
+
+
+
+                                                                                              14 de 15
+<PARSED TEXT FOR PAGE: 15 / 15>
+15 de 15
