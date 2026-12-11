@@ -1,6 +1,8 @@
-Transcrição textual do relatório anterior (não substitui o ODT original; sem imagens; estado histórico).
+Transcrição da versão atualizada do relatório (ODT de 14 páginas). As fotografias estão na pasta Evidencias. O formato original ODT não é substituído por esta transcrição.
 
-<PARSED TEXT FOR PAGE: 1 / 15>
+
+--- Página 1 ---
+
         RELATÓRIO DA
 PROVA DE APTIDÃO PROFISSIONAL
 
@@ -22,10 +24,14 @@ PROVA DE APTIDÃO PROFISSIONAL
 
 
        Albergaria-a-Velha | Ano letivo 2026/2027
-<PARSED TEXT FOR PAGE: 2 / 15>
+
+--- Página 2 ---
+
 AGRADECIMENTOS (facultativo)
  [Preencher no final, caso se justifique.]
-<PARSED TEXT FOR PAGE: 3 / 15>
+
+--- Página 3 ---
+
 RESUMO
  A minha Prova de Aptidão Profissional (PAP) consiste no desenvolvimento de um sistema
  eletrónico para uma máquina de basquetebol estilo arcade, com duas cestas e pontuação
@@ -35,10 +41,10 @@ RESUMO
  tempo. Dois seletores permitirão escolher o modo e ativar ou desativar os avisos sonoros. Uma
  aplicação Android deverá receber, por Bluetooth, os resultados das partidas de competição,
  guardar o histórico e permitir identificar os jogadores pelo nome. Até ao momento foram
- definidos os requisitos, escolhidos e recebidos os materiais e desenvolvida uma versão inicial do
- programa Arduino. Esta versão inclui estados de jogo, seleção de modos, temporizador e
- comandos para simular a pontuação no Monitor Série. A montagem física, a ligação dos
- sensores e displays e a aplicação Android ainda não foram concluídas. Este relatório apresenta
+ definidos os requisitos, recebidos os materiais e desenvolvida a programação do Arduino,
+ incluindo estados, modos, temporizador, sensores, botões, seletores e avisos sonoros. Foi
+ organizado o planeamento no Trello e no mapa de Gantt. A validação física está em curso; os
+ displays, o Bluetooth e a aplicação Android ainda não estão concluídos. Este relatório apresenta
  o planeamento, as decisões tomadas e o progresso efetivamente realizado.
  Palavras-chave: Arduino Mega; basquetebol arcade; sensores IR; displays de sete segmentos;
  Bluetooth.
@@ -51,30 +57,34 @@ ABSTRACT
  score displays and game timing. The planned operating modes are a 60-second competition mode
  and an unlimited free-play mode. An Android application is planned to receive competition results
  through Bluetooth, save game history and associate player names with scores. At this stage, the
- components have been selected and received, and an initial Arduino program has been developed.
- The physical assembly, electronic integration and Android application remain to be completed.
-<PARSED TEXT FOR PAGE: 4 / 15>
+ components have been received and the Arduino software includes game states, timing, sensors,
+ buttons, selectors and sound alerts. Planning has been organised using Trello and a Gantt chart.
+ Hardware validation is ongoing; display integration, Bluetooth and the Android application remain to
+ be completed.
+
+--- Página 4 ---
+
 ÍNDICE
-1. ENQUADRAMENTO LEGAL PAP.....................................................................................................5
-2.      INTRODUÇÃO...................................................................................................................................6
-3.      OBJETIVOS DO PROJETO...............................................................................................................7
-4.      FUNDAMENTAÇÃO DO PROJETO..................................................................................................8
-5.      DESENVOLVIMENTO E CONCRETIZAÇÃO DO PROJETO...........................................................9
-     5.1. Conceção e preparação............................................................................................................... 10
-     5.2. Execução / implementação..........................................................................................................10
-     5.3. Alterações e decisões tomadas....................................................................................................10
-     5.4. Produto, serviço, intervenção ou atuação final.............................................................................10
-     5.5. Evidências da concretização........................................................................................................10
-6.      CONCLUSÃO...................................................................................................................................10
-7.      REFERÊNCIAS BIBLIOGRÁFICAS.................................................................................................11
-8.      ANEXOS E APÊNDICES (quando aplicável)...................................................................................12
+1. ENQUADRAMENTO LEGAL PAP....................................................................................................5
+2.     INTRODUÇÃO.................................................................................................................................. 6
+3.     OBJETIVOS DO PROJETO..............................................................................................................7
+4.     FUNDAMENTAÇÃO DO PROJETO.................................................................................................8
+5.     DESENVOLVIMENTO E CONCRETIZAÇÃO DO PROJETO...........................................................8
+     5.1.     Conceção e preparação............................................................................................................ 8
+     5.2.     Execução / implementação........................................................................................................8
+     5.3.     Alterações e decisões tomadas............................................................................................... 10
+     5.4.     Produto, serviço, intervenção ou atuação final........................................................................10
+     5.5.     Evidências da concretização................................................................................................... 10
+6.     CONCLUSÃO.................................................................................................................................. 12
+7.     REFERÊNCIAS BIBLIOGRÁFICAS................................................................................................13
+8.     ANEXOS E APÊNDICES (quando aplicável)..................................................................................14
 
 
 
 
 ÍNDICE DE FIGURAS / TABELAS (quando aplicável)
-Figura 1 — Arduino Mega 2560, protoboard, cabos jumper, carregador USB e componentes embala-
-dos.
+Figura 1 — Arduino Mega 2560, protoboard, cabos jumper, carregador USB e componentes
+embalados.
 Figura 2 — Botão de painel e seletores rotativos.
 Figura 3 — Displays, fonte de alimentação e componentes eletrónicos de controlo.
 
@@ -82,7 +92,9 @@ Figura 3 — Displays, fonte de alimentação e componentes eletrónicos de cont
 LISTA DE SIGLAS E ABREVIATURAS (quando aplicável)
   PAP — Prova de Aptidão Profissional; IR — infravermelhos; USB — Universal Serial Bus; LED —
   díodo emissor de luz; IDE — ambiente de desenvolvimento integrado.
-<PARSED TEXT FOR PAGE: 5 / 15>
+
+--- Página 5 ---
+
 1. ENQUADRAMENTO LEGAL PAP
 A Prova de Aptidão Profissional (PAP) rege-se pelos seguintes diplomas:
    a) D.L. n.º 55/2018, de 6 de julho: Currículo dos ensinos básico e secundário e os princípios
@@ -117,8 +129,10 @@ Principais objetivos da PAP
 
 
 
-                                                                                                5 de 15
-<PARSED TEXT FOR PAGE: 6 / 15>
+                                                                                                5 de 14
+
+--- Página 6 ---
+
 2. INTRODUÇÃO
 
 
@@ -150,8 +164,10 @@ Organização do relatório
 
 
 
-                                                                                            6 de 15
-<PARSED TEXT FOR PAGE: 7 / 15>
+                                                                                            6 de 14
+
+--- Página 7 ---
+
 3. OBJETIVOS DO PROJETO
 • Definir os requisitos de funcionamento da máquina.
 • Selecionar e organizar os componentes eletrónicos.
@@ -168,17 +184,19 @@ Organização do relatório
 
 
 
-                                                                                             7 de 15
-<PARSED TEXT FOR PAGE: 8 / 15>
+                                                                                             7 de 14
+
+--- Página 8 ---
+
 4. FUNDAMENTAÇÃO DO PROJETO
 O projeto PontuaJá combina programação, eletrónica e comunicação entre dispositivos. O Arduino
 Mega 2560 será responsável pela gestão dos estados do jogo, leitura dos sensores infravermelhos,
-temporização, pontuação e controlo dos avisos sonoros. A programação é realizada em C/C++ no Ar-
-duino IDE, com recurso ao GitHub para organizar o código.
+temporização, pontuação e controlo dos avisos sonoros. A programação é realizada em C/C++ no
+Arduino IDE, com recurso ao GitHub para organizar o código.
 Os oito displays de sete segmentos apresentarão o tempo e as pontuações. O módulo HC-05 permitirá
 enviar os resultados das partidas de competição para uma aplicação Android, destinada ao registo do
-histórico e dos nomes dos jogadores. A alimentação e os circuitos de controlo dos displays serão vali-
-dados antes da montagem.
+histórico e dos nomes dos jogadores. A alimentação e os circuitos de controlo dos displays serão
+validados antes da montagem.
 O público-alvo é a comunidade escolar, principalmente os alunos, promovendo o entretenimento e a
 competição saudável.
 
@@ -197,41 +215,52 @@ competição saudável.
 
    5.2. Execução / implementação
 Até ao momento, defini os requisitos, selecionei os materiais e desenvolvi o programa de controlo do
-Arduino. O código inclui os estados do jogo, os modos livre e competição, o temporizador de 60 segun-
-dos, a pontuação independente e os comandos de simulação pelo Monitor Série.
+Arduino. O código inclui os estados do jogo, os modos livre e competição, o temporizador de 60
+segundos, a pontuação independente e os comandos de simulação pelo Monitor Série.
 Foram ainda programadas a leitura dos sensores IR com um intervalo de segurança de 300 ms, a
-leitura dos botões com proteção contra contactos repetidos, os seletores e uma sequência de três api-
-tos no final da competição. Foram efetuadas verificações de compilação no Arduino IDE. Falta comple-
-tar o cancelamento do aviso sonoro pelo RESET e pelo seletor de som.
-Os materiais foram recebidos, mas ainda não foram realizados testes físicos na placa. O acesso aos
-componentes está previsto para a próxima aula de PAP, em princípio a 2 de dezembro. As fotografias
-seguintes documentam os materiais recebidos.
+leitura dos botões com proteção contra contactos repetidos, os seletores e uma sequência de três
+apitos no final da competição. Foram efetuadas verificações de compilação no Arduino IDE. O controlo
+do aviso sonoro pelo RESET e pelo seletor de som integra a validação do programa.
+A montagem experimental e a validação do Arduino, sensores e comandos encontram-se em curso. O
+planeamento foi organizado no Trello e num mapa de Gantt, com tarefas, prazos e estados de
+execução. O repositório GitHub foi organizado por áreas do projeto. As fotografias seguintes
+documentam os materiais recebidos.
 
 
 
-                                                                                               8 de 15
-<PARSED TEXT FOR PAGE: 9 / 15>
- Figura 1 — Arduino Mega 2560, protoboard, cabos jumper, carregador USB e componentes embala-
-                                              dos.
-O Arduino controla o sistema; a protoboard e os cabos permitem realizar ligações de teste. O car-
-regador USB fornece alimentação de 5 V. Os dois sensores IR destinam-se à deteção dos cestos.
+
+                                                                                             8 de 14
+
+--- Página 9 ---
+
+     Figura 1 — Arduino Mega 2560, protoboard, cabos jumper, carregador USB e componentes
+                                          embalados.
+
+O Arduino controla o sistema; a protoboard e os cabos permitem realizar ligações de teste. O
+carregador USB fornece alimentação de 5 V. Os dois sensores IR destinam-se à deteção dos cestos.
 
 
 
 
                           Figura 2 — Botão de painel e seletores rotativos.
-O botão de painel destina-se a iniciar a partida. Os dois seletores permitem escolher o modo de jogo e
-ativar ou desativar o som. O botão RESET, previsto na lista de materiais, reinicia o sistema.
+
+O botão de painel destina-se a iniciar a partida com uma pressão curta e a reiniciar com uma pressão
+prolongada. Os dois seletores permitem escolher o modo de jogo e ativar ou desativar o som. O botão
+RESET, previsto na lista de materiais, reinicia o sistema.
 
 
 
-                                                                                               9 de 15
-<PARSED TEXT FOR PAGE: 10 / 15>
+
+                                                                                             9 de 14
+
+--- Página 10 ---
+
           Figura 3 — Displays, fonte de alimentação e componentes eletrónicos de controlo.
-Os oito displays apresentam o tempo e as pontuações. A fonte de 12 V destina-se ao circuito dos dis-
-plays. Os ULN2003A e transístores BC327-40 são componentes disponíveis para avaliação do circuito
-de controlo. O módulo HC-05 permite a comunicação Bluetooth; o buzzer ativo de 5 V emite os avisos
-sonoros. O módulo matricial MAX7219 será avaliado, sem utilização definitiva confirmada.
+
+Os oito displays apresentam o tempo e as pontuações. A fonte de 12 V destina-se ao circuito dos
+displays. Os ULN2003A e transístores BC327-40 são componentes disponíveis para avaliação do
+circuito de controlo. O módulo HC-05 permite a comunicação Bluetooth; o buzzer ativo de 5 V emite os
+avisos sonoros. O módulo matricial MAX7219 será avaliado, sem utilização definitiva confirmada.
 
 
    5.3. Alterações e decisões tomadas
@@ -239,8 +268,8 @@ Optei por sensores infravermelhos em vez de microinterruptores mecânicos. Defin
 jogo, sem função de pausa, e distribuí os oito displays por dois dígitos de tempo e três dígitos para
 cada jogador.
 Foi definido um intervalo de segurança de 300 ms para evitar contagens repetidas e um aviso de três
-apitos no final da competição. A aplicação Android será utilizada para guardar os resultados das par-
-tidas de competição, sem controlar diretamente a máquina.
+apitos no final da competição. A aplicação Android será utilizada para guardar os resultados das
+partidas de competição, sem controlar diretamente a máquina.
 
 
    5.4. Produto, serviço, intervenção ou atuação final
@@ -252,54 +281,62 @@ tidas de competição, sem controlar diretamente a máquina.
 
 
    5.5. Evidências da concretização
-
-                                                                                                 10 de 15
-<PARSED TEXT FOR PAGE: 11 / 15>
 As evidências disponíveis são as fotografias dos materiais recebidos (figuras 1 a 3), o código C/C++
 desenvolvido e as verificações de compilação no Arduino IDE. O código inclui os estados PARADO,
 A_DECORRER e TERMINADO, os comandos START, STOP, RESET, STATUS, P1 e P2, os modos
+
+                                                                                                 10 de 14
+
+--- Página 11 ---
+
 LIVRE e COMPETICAO e a temporização com millis().
-O aviso sonoro de três apitos já foi programado. Os testes físicos, a integração dos displays, a comuni-
-cação Bluetooth e a aplicação Android ainda estão por realizar. As capturas do Arduino IDE e os regis -
-tos de testes poderão ser acrescentados quando estiverem disponíveis.
+O aviso sonoro de três apitos já foi programado. A validação física está em curso; a integração dos
+displays, a comunicação Bluetooth e a aplicação Android ainda estão por concluir. O Trello e o mapa
+de Gantt constituem evidências adicionais do planeamento. As capturas do Arduino IDE e os registos
+de testes poderão ser acrescentados quando estiverem disponíveis.
 Repositório: https://github.com/joaoscosta40/PAP_JoaoCosta_26-27
 
 
 
 
-                                                                                               11 de 15
-<PARSED TEXT FOR PAGE: 12 / 15>
+                                                                                           11 de 14
+
+--- Página 12 ---
+
 6. CONCLUSÃO
 Dificuldades e estratégias de superação
-A principal dificuldade nesta fase é a indisponibilidade temporária dos materiais para testes. Para con-
-tinuar a avançar, tenho desenvolvido o código por etapas e realizado verificações de compilação. As
+Uma dificuldade inicial foi a indisponibilidade temporária dos materiais para testes. Para continuar a
+avançar, tenho desenvolvido o código por etapas e realizado verificações de compilação. As
 dificuldades da montagem serão analisadas após os testes físicos.
 
 
 Competências desenvolvidas
  Nesta fase, desenvolvi competências de organização, definição de requisitos e programação
- para Arduino, incluindo estados do jogo, condições e temporização com millis(). A integração dos
- componentes físicos ainda será realizada.
+ para Arduino, incluindo estados do jogo, condições e temporização com millis(). A validação dos
+ componentes físicos está em curso.
 Balanço crítico do projeto
   O principal ponto forte é a combinação de programação com um equipamento físico e interativo. A
-  principal limitação atual é ainda não existir uma montagem funcional. Os próximos passos passam
-  pela validação do circuito dos displays e pelos testes com os sensores.
+  principal limitação atual é ainda não existir uma montagem completa validada. Os próximos passos
+  passam pela validação do circuito dos displays e pelos testes com os sensores.
 Análise SWOT
   Forças:      projeto     prático      e     interativo;    componentes        já disponíveis.
-  Fraquezas: integração física ainda não iniciada; dependência de testes dos displays.
+  Fraquezas: integração física ainda em validação ; dependência de testes dos displays.
   Oportunidades: aplicar conhecimentos de programação, eletrónica e desenvolvimento Android.
   Ameaças: dificuldades técnicas na alimentação, cablagem e deteção dos cestos.
 Conclusão e trabalho futuro
  Até ao momento foram definidos os requisitos, os modos de jogo e a lista de componentes, e foi
- desenvolvida uma primeira versão do programa. Falta realizar a montagem, testar os sensores e
- os displays, integrar o buzzer e o Bluetooth e criar a aplicação Android. A avaliação final do
+ desenvolvida a programação de controlo, incluindo sensores, comandos e buzzer. Foi também
+ organizado o planeamento no Trello e no mapa de Gantt. Falta concluir a validação física,
+ integrar os displays e o Bluetooth e criar a aplicação Android. A avaliação final do
  funcionamento será feita após estas etapas.
 
 
 
 
-                                                                                               12 de 15
-<PARSED TEXT FOR PAGE: 13 / 15>
+                                                                                              12 de 14
+
+--- Página 13 ---
+
 7. REFERÊNCIAS BIBLIOGRÁFICAS
  Repositório        do      projeto:       https://github.com/joaoscosta40/PAP_JoaoCosta_26-27
  [Acrescentar as fichas técnicas e outras fontes realmente utilizadas.]
@@ -307,17 +344,17 @@ Conclusão e trabalho futuro
 
 
 
-                                                                                         13 de 15
-<PARSED TEXT FOR PAGE: 14 / 15>
+                                                                                         13 de 14
+
+--- Página 14 ---
+
 8. ANEXOS E APÊNDICES (quando aplicável)
 Anexos
   [Adicionar fichas técnicas dos componentes, se utilizadas.]
 Apêndices
-  [Adicionar código-fonte, esquemas elétricos e registos de testes quando estiverem disponíveis.]
+  [Adicionar código-fonte, esquemas elétricos e registos de testes quando estiverem disponíveis]
 
 
 
 
-                                                                                              14 de 15
-<PARSED TEXT FOR PAGE: 15 / 15>
-15 de 15
+                                                                                              14 de 14
