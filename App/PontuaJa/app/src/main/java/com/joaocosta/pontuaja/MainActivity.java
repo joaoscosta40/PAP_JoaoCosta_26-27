@@ -205,7 +205,7 @@ public class MainActivity extends Activity {
         button(c,"Desligar Bluetooth",0xff233247,WHITE,()->{disconnect();render();});
         LinearLayout t=card(body,0);section(t,"Diagnóstico");EditText e=field(t,"","Mensagem de teste");pair(t,action("Enviar",0xff233247,WHITE,()->send(e.getText().toString())),action("STATUS",0xff233247,WHITE,()->send("STATUS")),12);
         logView=label(terminal.isEmpty()?"Sem mensagens":terminal,12,MUTED,false);logView.setTextIsSelectable(true);pad(logView,12,12);logView.setBackground(shape(0xff0c1623,16,0));add(t,logView,0);
-        add(body,center("PontuaJá 3.0 · PAP 2026/2027",11,MUTED,false),0);
+        add(body,center("PontuaJá 3.0.1 · PAP 2026/2027",11,MUTED,false),0);
     }
     void toast(String message){Toast.makeText(this,message,Toast.LENGTH_SHORT).show();}
     void connect(){
@@ -264,7 +264,7 @@ public class MainActivity extends Activity {
                 case 4:
                     p.setStyle(Paint.Style.FILL);path.moveTo(8,4.5f);path.lineTo(20,12);path.lineTo(8,19.5f);path.close();c.drawPath(path,p);break;
                 case 5:
-                    c.drawArc(4,4,20,20,-90,295,false,p);path.moveTo(4,4);path.lineTo(4,10);path.lineTo(10,10);c.drawPath(path,p);break;
+                    c.drawArc(4,4,20,20,180,300,false,p);path.moveTo(4,5.5f);path.lineTo(4,12);path.lineTo(10.5f,12);c.drawPath(path,p);break;
                 case 6:
                     p.setStyle(Paint.Style.FILL);c.drawRoundRect(6,6,18,18,2,2,p);break;
                 case 7:
