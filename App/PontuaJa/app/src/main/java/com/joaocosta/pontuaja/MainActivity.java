@@ -57,7 +57,7 @@ public class MainActivity extends Activity {
     void section(LinearLayout p,String title){add(p,heading(title,17),10);}
     TextView action(String s,int color,int foreground,Runnable r){TextView t=center(s,14,foreground,true);t.setMinHeight(dp(46));pad(t,11,8);t.setBackground(new RippleDrawable(ColorStateList.valueOf(0x33ffffff),shape(color,23,0),null));t.setOnClickListener(v->r.run());return t;}
     LinearLayout iconAction(String s,int icon,int color,int foreground,Runnable r){
-        LinearLayout l=row();l.setGravity(Gravity.CENTER);l.setMinHeight(dp(50));pad(l,10,8);
+        LinearLayout l=row();l.setGravity(Gravity.CENTER);l.setMinimumHeight(dp(50));pad(l,10,8);
         IconView glyph=new IconView(icon,foreground);LinearLayout.LayoutParams ip=new LinearLayout.LayoutParams(dp(19),dp(19));ip.rightMargin=dp(8);l.addView(glyph,ip);
         l.addView(label(s,14,foreground,true));l.setBackground(new RippleDrawable(ColorStateList.valueOf(0x33ffffff),shape(color,25,0),null));l.setOnClickListener(v->r.run());l.setContentDescription(s);return l;
     }
