@@ -1,4 +1,5 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="64dp" android:height="64dp" android:viewportWidth="64" android:viewportHeight="64"><path android:fillColor="#FF822B" android:pathData="M32,4 A28,28 0,1 0,32 60 A28,28 0,1 0,32 4Z"/>
-    <path android:fillColor="#FFD0A0" android:pathData="M32,7 A25,25 0,0 1,53 19 Q42,11 32,11 Q18,11 10,23 A25,25 0,0 1,32 7Z"/>
-    <path android:fillColor="#00000000" android:strokeColor="#101827" android:strokeWidth="2.8" android:strokeLineCap="round" android:pathData="M12,12 L52,52 M12,52 L52,12 M5,31 C22,42 41,23 59,33 M30,5 C20,25 40,43 34,59"/>
-    <path android:fillColor="#00000000" android:strokeColor="#101827" android:strokeWidth="2.5" android:pathData="M32,4 A28,28 0,1 0,32 60 A28,28 0,1 0,32 4Z"/></vector>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="64dp" android:height="64dp" android:viewportWidth="64" android:viewportHeight="64"><path android:fillColor="#FF9145" android:pathData="M32,3 A29,29 0,1 0,32 61 A29,29 0,1 0,32 3Z"/>
+<group android:pivotX="32" android:pivotY="32" android:rotation="-18">
+<clip-path android:pathData="M32,3 A29,29 0,1 0,32 61 A29,29 0,1 0,32 3Z"/>
+<path android:fillColor="#00000000" android:strokeColor="#182332" android:strokeWidth="3.1" android:strokeLineCap="round" android:pathData="M32,2 L32,62 M2,32 L62,32 M9,8 C27,16 27,48 9,56 M55,8 C37,16 37,48 55,56"/>
+</group></vector>
